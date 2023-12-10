@@ -33,6 +33,7 @@ Welcome to the 7376222IT115 wiki!
    3. ng new 7376222IT115
    4. cd 7376222IT115
    5. ng serve
+
  ScreenShots:
    
  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/0d6c0824-3f84-44a3-9714-71c787dcefdb)
