@@ -6,6 +6,12 @@ Welcome to the 7376222IT115 wiki!
    3. Open Command prompt and use node -v & npm -v commands
    ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/4fa1740c-a994-4ac3-98ad-a0ab23119397)
 
+ Git Install Prompt:
+
+   
+  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/8077a224-64d7-4ee9-bc43-c0797977ca2c)
+
+
  Hello World in Node:
    1. Create a new folder and a new file
    2. Type the Hello world code the the newly created file (1_node.js)
