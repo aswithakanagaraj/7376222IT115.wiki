@@ -12,6 +12,7 @@ Welcome to the 7376222IT115 wiki!
    3. Run the code in a new terminal
 
        Commands used:
+
             1. ls (list of directories)
             2. cd (change directory)
             3. node <directory name> (to run the code)
