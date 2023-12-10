@@ -46,5 +46,8 @@ Welcome to the 7376222IT115 wiki!
  
  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/0a2785ca-2156-4291-8048-1e3daf4f48ea)
 
+EXPRESS JS:
+   1. Create a expressjs Directory
+   2. Write the REST code in index sub directory
 
 
