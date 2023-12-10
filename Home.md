@@ -1,4 +1,5 @@
 Welcome to the 7376222IT115 wiki! 
+
  Installation Process:
    1. Created Github account
    2. Installed Node.js
