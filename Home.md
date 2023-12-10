@@ -26,4 +26,22 @@ Welcome to the 7376222IT115 wiki!
 
  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c5ae73a3-a0f6-4708-818f-9da280fa8c6b)
 
+ Run the following commands:
+  
+   1. npm install -g @angular/cli
+   2. ng version
+   3. ng new 7376222IT115
+   4. cd 7376222IT115
+   5. ng serve
+ ScreenShots:
+   
+ ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/0d6c0824-3f84-44a3-9714-71c787dcefdb)
+ 
+ ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/d828f9d9-a89d-4649-8264-bacf253f7896)
+
+ ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/21902747-a7f2-4509-8b3e-468a509a7e2e)
+ 
+ ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/8a454f5b-3987-49f9-820a-80c85a99cd4e)
+
+
 
