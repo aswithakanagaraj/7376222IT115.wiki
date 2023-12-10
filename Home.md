@@ -19,6 +19,7 @@ Welcome to the 7376222IT115 wiki!
    4. Run the code in local host
 
 CODE:   
+
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/19b0bae9-df9b-46d5-8675-44f00fa52589)
 
 OUTPUT:
