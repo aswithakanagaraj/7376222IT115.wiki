@@ -54,6 +54,14 @@ Welcome to the 7376222IT115 wiki!
 
 EXPRESS JS:
    1. Create a expressjs Directory
-   2. Write the REST code in index sub directory
+   2. Write the REST code in index.js sub directory
+   3. 
+
+MANGO DB:
+   1. Install Mango DB 
+
+ScreenShot of Mango DB Compass:
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/a7d7d0d3-4f27-4579-8fb5-caeb6aeffbdd)
 
 
