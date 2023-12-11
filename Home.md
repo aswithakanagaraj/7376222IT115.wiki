@@ -63,5 +63,17 @@ MANGO DB:
 ScreenShot of Mango DB Compass:
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/a7d7d0d3-4f27-4579-8fb5-caeb6aeffbdd)
+ 
+   2. Run db.createCollection("first_collection_7376222IT115") command
+
+ScreenShot
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c46c84f1-10bf-4a05-8ad2-8c4e5c0a6156)
+
+   3. Run db.first_collection_7376222IT115.insertOne({name:"ASWITHA",Reg_number:"7376222IT115"}); command
+
+ScreenShot
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c2a92f05-5f24-4875-8c1a-bbb4fbae87ed)
 
 
