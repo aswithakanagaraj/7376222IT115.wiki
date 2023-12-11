@@ -90,7 +90,8 @@ ScreenShot
 
 
 POSTMAN:
-    Postman is an API(application programming interface) development tool which helps to build, test and modify APIs
+
+ Postman is an API(application programming interface) development tool which helps to build, test and modify APIs
    1. Install the application
 
 HOME PAGE OF POSTMAN
