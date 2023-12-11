@@ -86,7 +86,9 @@ ScreenShot
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c7f6bae9-ca52-4652-a7ef-a2d67ddf914e)
 
-   5. 
+   5. Connect to the Server  by creating config, controllers, models, routes folder and their respective files with code
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/dd0dc55e-86f8-4897-b386-d4d750b3312d)
 
 
 POSTMAN:
