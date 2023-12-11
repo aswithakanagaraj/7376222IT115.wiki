@@ -32,6 +32,8 @@ Welcome to the 7376222IT115 wiki!
 
  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c5ae73a3-a0f6-4708-818f-9da280fa8c6b)
 
+ANGULAR JS:
+
  Run the following commands:
   
    1. npm install -g @angular/cli
@@ -75,5 +77,25 @@ ScreenShot
 ScreenShot
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c2a92f05-5f24-4875-8c1a-bbb4fbae87ed)
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/e61bd518-8f3b-46d4-ae9b-ec2ea38935b4)
+ 
+   4. Run db.first_collection_7376222IT115.find(); command
+
+ScreenShot
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/c7f6bae9-ca52-4652-a7ef-a2d67ddf914e)
+
+   5. 
+
+
+POSTMAN:
+    Postman is an API(application programming interface) development tool which helps to build, test and modify APIs
+   1. Install the application
+
+HOME PAGE OF POSTMAN
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/45917662-5fe6-47d9-b7c7-e1a59ca8b7ec)
+
 
 
