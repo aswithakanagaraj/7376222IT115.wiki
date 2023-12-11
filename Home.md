@@ -57,7 +57,6 @@ ANGULAR JS:
 EXPRESS JS:
    1. Create a expressjs Directory
    2. Write the REST code in index.js sub directory
-   3. 
 
 MANGO DB:
    1. Install Mango DB 
@@ -110,7 +109,7 @@ POSTING IN POSTMAN
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/6d9d7ec5-88f3-4314-9f4d-69eaadf5cd77)
 
-                                         FINAL OUTPUT IN MONGODB
+                                    FINAL OUTPUT IN MONGODB
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/11bec7e3-b98c-46b5-b922-db4733b5d59a)
 
