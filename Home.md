@@ -89,6 +89,8 @@ ScreenShot
    5. Connect to the Server  by creating config, controllers, models, routes folder and their respective files with code
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/dd0dc55e-86f8-4897-b386-d4d750b3312d)
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/056e8767-5deb-4e29-a2a9-9edb4dbafd49)
+
 
 
 POSTMAN:
@@ -100,5 +102,16 @@ HOME PAGE OF POSTMAN
 
 ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/45917662-5fe6-47d9-b7c7-e1a59ca8b7ec)
 
+RUNNING IN POSTMAN
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/a15d3c04-20fe-4cdd-b657-a41260d36d85)
+
+POSTING IN POSTMAN
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/6d9d7ec5-88f3-4314-9f4d-69eaadf5cd77)
+
+                                         FINAL OUTPUT IN MONGODB
+
+![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/11bec7e3-b98c-46b5-b922-db4733b5d59a)
 
 
